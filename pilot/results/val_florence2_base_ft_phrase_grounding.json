@@ -1,0 +1,4008 @@
+{
+  "config": {
+    "coda_root": "data/CODA",
+    "split": "val",
+    "model": "florence2_base_ft_phrase_grounding",
+    "device": "cuda:0",
+    "limit": 100,
+    "seed": 42,
+    "warmup": 5,
+    "max_detections": 100,
+    "prompts_file": "prompts.txt",
+    "output": null,
+    "caption": "a traffic cone, road debris, and a cardboard box",
+    "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+    "prompts": [],
+    "latency_definition": "warm model, RGB PIL image already decoded; includes preprocessing, model, and postprocessing"
+  },
+  "timing": {
+    "n": 100,
+    "mean_ms": 91.74823109176941,
+    "median_ms": 88.21343199815601,
+    "p95_ms": 110.38666614331305,
+    "fps_sequential_estimate": 10.899392697825085
+  },
+  "peak_pytorch_allocated_gb": 0.6127853393554688,
+  "images": [
+    {
+      "image_id": 54,
+      "file_name": "0054.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            73.0,
+            488.0,
+            122.0,
+            648.0
+          ],
+          [
+            0.0,
+            388.0,
+            1352.0,
+            718.0
+          ],
+          [
+            132.0,
+            415.0,
+            503.0,
+            543.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 89.08839395735413
+    },
+    {
+      "image_id": 205,
+      "file_name": "0205.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            1061.0,
+            466.0,
+            1352.0,
+            718.0
+          ],
+          [
+            1061.0,
+            467.0,
+            1352.0,
+            718.0
+          ],
+          [
+            575.0,
+            0.0,
+            1156.0,
+            402.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 86.15957503207028
+    },
+    {
+      "image_id": 218,
+      "file_name": "0218.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            145.0,
+            171.0,
+            435.0,
+            718.0
+          ],
+          [
+            147.0,
+            379.0,
+            432.0,
+            718.0
+          ],
+          [
+            273.0,
+            487.0,
+            400.0,
+            654.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "a traffic cone",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 84.30613798554987
+    },
+    {
+      "image_id": 245,
+      "file_name": "0245.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            287.0,
+            368.0,
+            520.0,
+            564.0
+          ],
+          [
+            0.0,
+            376.0,
+            1352.0,
+            718.0
+          ],
+          [
+            1201.0,
+            66.0,
+            1352.0,
+            387.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 88.1674240808934
+    },
+    {
+      "image_id": 261,
+      "file_name": "0261.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            243.0,
+            509.0,
+            325.0,
+            666.0
+          ],
+          [
+            0.0,
+            394.0,
+            1352.0,
+            718.0
+          ],
+          [
+            1167.0,
+            366.0,
+            1244.0,
+            435.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 89.93279095739126
+    },
+    {
+      "image_id": 263,
+      "file_name": "0263.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            1075.0,
+            449.0,
+            1184.0,
+            541.0
+          ],
+          [
+            191.0,
+            459.0,
+            271.0,
+            574.0
+          ],
+          [
+            0.0,
+            363.0,
+            1352.0,
+            718.0
+          ],
+          [
+            1075.0,
+            450.0,
+            1184.0,
+            541.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 97.99546399153769
+    },
+    {
+      "image_id": 356,
+      "file_name": "0356.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            390.0,
+            256.0,
+            899.0,
+            718.0
+          ],
+          [
+            392.0,
+            258.0,
+            899.0,
+            718.0
+          ],
+          [
+            866.0,
+            448.0,
+            1352.0,
+            718.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 89.55491497181356
+    },
+    {
+      "image_id": 376,
+      "file_name": "0376.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            1031.0,
+            553.0,
+            1106.0,
+            691.0
+          ],
+          [
+            1145.0,
+            602.0,
+            1205.0,
+            718.0
+          ],
+          [
+            1031.0,
+            553.0,
+            1107.0,
+            691.0
+          ],
+          [
+            1145.0,
+            603.0,
+            1205.0,
+            718.0
+          ],
+          [
+            600.0,
+            261.0,
+            785.0,
+            493.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "a traffic cone",
+          "road debris",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 109.83833204954863
+    },
+    {
+      "image_id": 459,
+      "file_name": "0459.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            1145.0,
+            451.0,
+            1352.0,
+            718.0
+          ],
+          [
+            1147.0,
+            453.0,
+            1352.0,
+            718.0
+          ],
+          [
+            1153.0,
+            458.0,
+            1352.0,
+            598.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 89.4698949996382
+    },
+    {
+      "image_id": 543,
+      "file_name": "0543.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            974.0,
+            457.0,
+            1147.0,
+            630.0
+          ],
+          [
+            974.0,
+            457.0,
+            1145.0,
+            630.0
+          ],
+          [
+            974.0,
+            457.0,
+            1144.0,
+            630.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 88.5189309483394
+    },
+    {
+      "image_id": 570,
+      "file_name": "0570.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            365.0,
+            528.0,
+            464.0,
+            695.0
+          ],
+          [
+            1202.0,
+            537.0,
+            1282.0,
+            690.0
+          ],
+          [
+            0.0,
+            406.0,
+            1352.0,
+            718.0
+          ],
+          [
+            514.0,
+            82.0,
+            793.0,
+            422.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 99.93511298671365
+    },
+    {
+      "image_id": 585,
+      "file_name": "0585.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            718.0,
+            299.0,
+            874.0,
+            492.0
+          ],
+          [
+            0.0,
+            422.0,
+            1352.0,
+            718.0
+          ],
+          [
+            720.0,
+            300.0,
+            873.0,
+            492.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 88.6046449886635
+    },
+    {
+      "image_id": 646,
+      "file_name": "0646.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            896.0,
+            428.0,
+            961.0,
+            523.0
+          ],
+          [
+            0.0,
+            406.0,
+            1302.0,
+            718.0
+          ],
+          [
+            652.0,
+            311.0,
+            884.0,
+            435.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 88.7463609687984
+    },
+    {
+      "image_id": 654,
+      "file_name": "0654.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            752.0,
+            414.0,
+            1160.0,
+            539.0
+          ],
+          [
+            752.0,
+            415.0,
+            1160.0,
+            539.0
+          ],
+          [
+            373.0,
+            284.0,
+            542.0,
+            431.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 88.08027708437294
+    },
+    {
+      "image_id": 713,
+      "file_name": "0713.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            388.0,
+            506.0,
+            469.0,
+            662.0
+          ],
+          [
+            499.0,
+            465.0,
+            549.0,
+            556.0
+          ],
+          [
+            347.0,
+            646.0,
+            455.0,
+            698.0
+          ],
+          [
+            0.0,
+            109.0,
+            339.0,
+            525.0
+          ],
+          [
+            0.0,
+            109.0,
+            336.0,
+            438.0
+          ],
+          [
+            710.0,
+            182.0,
+            957.0,
+            500.0
+          ],
+          [
+            712.0,
+            183.0,
+            955.0,
+            415.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "a traffic cone",
+          "road debris",
+          "a cardboard box",
+          "a cardboard box",
+          "a cardboard box",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 131.65666407439858
+    },
+    {
+      "image_id": 760,
+      "file_name": "0760.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            0.0,
+            447.0,
+            1279.0,
+            718.0
+          ],
+          [
+            0.0,
+            447.0,
+            792.0,
+            718.0
+          ],
+          [
+            0.0,
+            448.0,
+            1279.0,
+            718.0
+          ],
+          [
+            0.0,
+            547.0,
+            347.0,
+            718.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 98.92849996685982
+    },
+    {
+      "image_id": 768,
+      "file_name": "0768.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            405.0,
+            420.0,
+            981.0,
+            718.0
+          ],
+          [
+            276.0,
+            574.0,
+            317.0,
+            637.0
+          ],
+          [
+            405.0,
+            420.0,
+            981.0,
+            718.0
+          ],
+          [
+            405.0,
+            421.0,
+            981.0,
+            718.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 109.58440497051924
+    },
+    {
+      "image_id": 793,
+      "file_name": "0793.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            488.0,
+            356.0,
+            808.0,
+            640.0
+          ],
+          [
+            0.0,
+            482.0,
+            1279.0,
+            718.0
+          ],
+          [
+            546.0,
+            407.0,
+            807.0,
+            639.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 99.76207802537829
+    },
+    {
+      "image_id": 828,
+      "file_name": "0828.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            617.0,
+            441.0,
+            741.0,
+            546.0
+          ],
+          [
+            0.0,
+            490.0,
+            1278.0,
+            718.0
+          ],
+          [
+            594.0,
+            304.0,
+            714.0,
+            381.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 88.28342601191252
+    },
+    {
+      "image_id": 838,
+      "file_name": "0838.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            370.0,
+            387.0,
+            555.0,
+            617.0
+          ],
+          [
+            0.0,
+            548.0,
+            1279.0,
+            718.0
+          ],
+          [
+            372.0,
+            388.0,
+            554.0,
+            616.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 85.7017949456349
+    },
+    {
+      "image_id": 840,
+      "file_name": "0840.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            545.0,
+            442.0,
+            769.0,
+            718.0
+          ],
+          [
+            905.0,
+            583.0,
+            932.0,
+            626.0
+          ],
+          [
+            545.0,
+            443.0,
+            769.0,
+            718.0
+          ],
+          [
+            554.0,
+            443.0,
+            699.0,
+            593.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 99.4579290272668
+    },
+    {
+      "image_id": 913,
+      "file_name": "0913.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            480.0,
+            255.0,
+            722.0,
+            515.0
+          ],
+          [
+            0.0,
+            376.0,
+            1278.0,
+            718.0
+          ],
+          [
+            481.0,
+            256.0,
+            721.0,
+            514.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 85.44118097051978
+    },
+    {
+      "image_id": 1023,
+      "file_name": "1023.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            0.0,
+            225.0,
+            423.0,
+            718.0
+          ],
+          [
+            503.0,
+            381.0,
+            740.0,
+            626.0
+          ],
+          [
+            0.0,
+            226.0,
+            423.0,
+            718.0
+          ],
+          [
+            0.0,
+            226.0,
+            421.0,
+            718.0
+          ],
+          [
+            503.0,
+            381.0,
+            740.0,
+            625.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "a traffic cone",
+          "road debris",
+          "a cardboard box",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 110.63897097483277
+    },
+    {
+      "image_id": 1144,
+      "file_name": "1144.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            71.0,
+            453.0,
+            481.0,
+            717.0
+          ],
+          [
+            71.0,
+            453.0,
+            481.0,
+            717.0
+          ],
+          [
+            71.0,
+            453.0,
+            479.0,
+            716.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 86.04989398736507
+    },
+    {
+      "image_id": 1171,
+      "file_name": "1171.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            0.0,
+            309.0,
+            405.0,
+            685.0
+          ],
+          [
+            1151.0,
+            347.0,
+            1278.0,
+            575.0
+          ]
+        ],
+        "scores": [
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 71.75542903132737
+    },
+    {
+      "image_id": 1274,
+      "file_name": "1274.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            238.0,
+            0.0,
+            756.0,
+            711.0
+          ],
+          [
+            697.0,
+            549.0,
+            1127.0,
+            699.0
+          ],
+          [
+            240.0,
+            0.0,
+            755.0,
+            709.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 85.82592802122235
+    },
+    {
+      "image_id": 1308,
+      "file_name": "1308.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            425.0,
+            538.0,
+            461.0,
+            597.0
+          ],
+          [
+            486.0,
+            533.0,
+            516.0,
+            579.0
+          ],
+          [
+            0.0,
+            502.0,
+            1279.0,
+            718.0
+          ],
+          [
+            373.0,
+            433.0,
+            505.0,
+            574.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 96.53626405633986
+    },
+    {
+      "image_id": 1333,
+      "file_name": "1333.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            622.0,
+            293.0,
+            784.0,
+            563.0
+          ],
+          [
+            0.0,
+            474.0,
+            359.0,
+            718.0
+          ],
+          [
+            624.0,
+            294.0,
+            782.0,
+            561.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 89.35143705457449
+    },
+    {
+      "image_id": 1339,
+      "file_name": "1339.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            684.0,
+            559.0,
+            728.0,
+            627.0
+          ],
+          [
+            843.0,
+            548.0,
+            880.0,
+            609.0
+          ],
+          [
+            889.0,
+            557.0,
+            924.0,
+            618.0
+          ],
+          [
+            0.0,
+            514.0,
+            1279.0,
+            718.0
+          ],
+          [
+            0.0,
+            507.0,
+            281.0,
+            563.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "a traffic cone",
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 106.56098800245672
+    },
+    {
+      "image_id": 1402,
+      "file_name": "1402.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            0.0,
+            0.0,
+            1278.0,
+            718.0
+          ],
+          [
+            0.0,
+            255.0,
+            76.0,
+            551.0
+          ]
+        ],
+        "scores": [
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 72.48375401832163
+    },
+    {
+      "image_id": 1576,
+      "file_name": "1576.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            343.0,
+            417.0,
+            676.0,
+            718.0
+          ],
+          [
+            0.0,
+            525.0,
+            369.0,
+            566.0
+          ],
+          [
+            640.0,
+            346.0,
+            1278.0,
+            718.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 85.29148192610592
+    },
+    {
+      "image_id": 1629,
+      "file_name": "1629.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            931.0,
+            474.0,
+            1110.0,
+            718.0
+          ],
+          [
+            931.0,
+            475.0,
+            1110.0,
+            718.0
+          ],
+          [
+            817.0,
+            168.0,
+            886.0,
+            276.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 89.06381099950522
+    },
+    {
+      "image_id": 1717,
+      "file_name": "1717.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            481.0,
+            107.0,
+            864.0,
+            670.0
+          ],
+          [
+            481.0,
+            108.0,
+            864.0,
+            670.0
+          ],
+          [
+            482.0,
+            426.0,
+            537.0,
+            569.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 85.18777997232974
+    },
+    {
+      "image_id": 1729,
+      "file_name": "1729.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            643.0,
+            407.0,
+            829.0,
+            603.0
+          ],
+          [
+            0.0,
+            525.0,
+            1279.0,
+            718.0
+          ],
+          [
+            644.0,
+            407.0,
+            828.0,
+            602.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 85.85002098698169
+    },
+    {
+      "image_id": 1742,
+      "file_name": "1742.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            511.0,
+            512.0,
+            693.0,
+            574.0
+          ],
+          [
+            511.0,
+            527.0,
+            546.0,
+            574.0
+          ],
+          [
+            0.0,
+            522.0,
+            1279.0,
+            718.0
+          ],
+          [
+            597.0,
+            517.0,
+            636.0,
+            568.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 100.00456601846963
+    },
+    {
+      "image_id": 1764,
+      "file_name": "1764.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            513.0,
+            100.0,
+            965.0,
+            718.0
+          ],
+          [
+            513.0,
+            101.0,
+            965.0,
+            718.0
+          ],
+          [
+            513.0,
+            101.0,
+            964.0,
+            718.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 86.21208695694804
+    },
+    {
+      "image_id": 1792,
+      "file_name": "1792.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            812.0,
+            330.0,
+            1230.0,
+            639.0
+          ],
+          [
+            812.0,
+            330.0,
+            1230.0,
+            639.0
+          ],
+          [
+            814.0,
+            330.0,
+            1229.0,
+            639.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 88.72478106059134
+    },
+    {
+      "image_id": 1800,
+      "file_name": "1800.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            906.0,
+            618.0,
+            949.0,
+            682.0
+          ],
+          [
+            0.0,
+            546.0,
+            1279.0,
+            718.0
+          ],
+          [
+            719.0,
+            478.0,
+            825.0,
+            596.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 85.98614402581006
+    },
+    {
+      "image_id": 1806,
+      "file_name": "1806.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            849.0,
+            211.0,
+            937.0,
+            543.0
+          ],
+          [
+            0.0,
+            466.0,
+            1278.0,
+            718.0
+          ],
+          [
+            584.0,
+            391.0,
+            796.0,
+            515.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 88.87054200749844
+    },
+    {
+      "image_id": 1829,
+      "file_name": "1829.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            793.0,
+            379.0,
+            1120.0,
+            671.0
+          ],
+          [
+            793.0,
+            379.0,
+            1118.0,
+            670.0
+          ],
+          [
+            793.0,
+            379.0,
+            1117.0,
+            670.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 96.68761701323092
+    },
+    {
+      "image_id": 1867,
+      "file_name": "1867.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            165.0,
+            613.0,
+            223.0,
+            718.0
+          ],
+          [
+            291.0,
+            407.0,
+            611.0,
+            718.0
+          ],
+          [
+            291.0,
+            407.0,
+            612.0,
+            718.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 110.5533940717578
+    },
+    {
+      "image_id": 1877,
+      "file_name": "1877.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            168.0,
+            351.0,
+            776.0,
+            703.0
+          ],
+          [
+            0.0,
+            515.0,
+            1278.0,
+            718.0
+          ],
+          [
+            1011.0,
+            287.0,
+            1278.0,
+            515.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 100.99677694961429
+    },
+    {
+      "image_id": 1906,
+      "file_name": "1906.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            361.0,
+            0.0,
+            780.0,
+            583.0
+          ],
+          [
+            363.0,
+            0.0,
+            780.0,
+            582.0
+          ],
+          [
+            363.0,
+            0.0,
+            779.0,
+            582.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 87.18895295169204
+    },
+    {
+      "image_id": 1908,
+      "file_name": "1908.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            650.0,
+            505.0,
+            695.0,
+            562.0
+          ],
+          [
+            650.0,
+            505.0,
+            694.0,
+            562.0
+          ],
+          [
+            897.0,
+            315.0,
+            1278.0,
+            640.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 88.23221398051828
+    },
+    {
+      "image_id": 2006,
+      "file_name": "2006.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            664.0,
+            414.0,
+            698.0,
+            481.0
+          ],
+          [
+            0.0,
+            474.0,
+            1278.0,
+            718.0
+          ],
+          [
+            976.0,
+            351.0,
+            1223.0,
+            484.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 84.99581599608064
+    },
+    {
+      "image_id": 2007,
+      "file_name": "2007.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            469.0,
+            308.0,
+            685.0,
+            641.0
+          ],
+          [
+            0.0,
+            559.0,
+            476.0,
+            718.0
+          ],
+          [
+            470.0,
+            309.0,
+            684.0,
+            641.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 88.0903220968321
+    },
+    {
+      "image_id": 2021,
+      "file_name": "2021.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            494.0,
+            281.0,
+            686.0,
+            546.0
+          ],
+          [
+            0.0,
+            443.0,
+            1278.0,
+            718.0
+          ],
+          [
+            0.0,
+            442.0,
+            504.0,
+            612.0
+          ],
+          [
+            0.0,
+            203.0,
+            430.0,
+            533.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 95.9192009177059
+    },
+    {
+      "image_id": 2153,
+      "file_name": "2153.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            398.0,
+            476.0,
+            497.0,
+            648.0
+          ],
+          [
+            0.0,
+            538.0,
+            1278.0,
+            718.0
+          ],
+          [
+            327.0,
+            356.0,
+            840.0,
+            561.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 94.94965802878141
+    },
+    {
+      "image_id": 2167,
+      "file_name": "2167.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            570.0,
+            507.0,
+            647.0,
+            586.0
+          ],
+          [
+            0.0,
+            539.0,
+            1279.0,
+            718.0
+          ],
+          [
+            570.0,
+            508.0,
+            646.0,
+            585.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 85.88650007732213
+    },
+    {
+      "image_id": 2170,
+      "file_name": "2170.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            292.0,
+            577.0,
+            352.0,
+            677.0
+          ],
+          [
+            411.0,
+            568.0,
+            448.0,
+            635.0
+          ],
+          [
+            0.0,
+            556.0,
+            1279.0,
+            718.0
+          ],
+          [
+            529.0,
+            462.0,
+            691.0,
+            618.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 98.96613901946694
+    },
+    {
+      "image_id": 2188,
+      "file_name": "2188.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            801.0,
+            343.0,
+            1279.0,
+            718.0
+          ],
+          [
+            0.0,
+            471.0,
+            948.0,
+            718.0
+          ],
+          [
+            801.0,
+            344.0,
+            1279.0,
+            718.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 86.25587995629758
+    },
+    {
+      "image_id": 2194,
+      "file_name": "2194.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            389.0,
+            34.0,
+            813.0,
+            699.0
+          ],
+          [
+            389.0,
+            35.0,
+            813.0,
+            699.0
+          ],
+          [
+            389.0,
+            35.0,
+            812.0,
+            698.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 88.19465001579374
+    },
+    {
+      "image_id": 2212,
+      "file_name": "2212.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            289.0,
+            0.0,
+            944.0,
+            711.0
+          ],
+          [
+            291.0,
+            0.0,
+            942.0,
+            710.0
+          ],
+          [
+            291.0,
+            0.0,
+            941.0,
+            709.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 85.1767590502277
+    },
+    {
+      "image_id": 2254,
+      "file_name": "2254.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            257.0,
+            458.0,
+            561.0,
+            553.0
+          ],
+          [
+            0.0,
+            512.0,
+            1278.0,
+            718.0
+          ],
+          [
+            257.0,
+            459.0,
+            561.0,
+            552.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 87.69315597601235
+    },
+    {
+      "image_id": 2277,
+      "file_name": "2277.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            525.0,
+            667.0,
+            577.0,
+            705.0
+          ],
+          [
+            525.0,
+            667.0,
+            577.0,
+            705.0
+          ],
+          [
+            1257.0,
+            410.0,
+            1279.0,
+            614.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 86.69711300171912
+    },
+    {
+      "image_id": 2278,
+      "file_name": "2278.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            356.0,
+            276.0,
+            794.0,
+            718.0
+          ],
+          [
+            858.0,
+            556.0,
+            1278.0,
+            676.0
+          ],
+          [
+            356.0,
+            276.0,
+            794.0,
+            718.0
+          ],
+          [
+            356.0,
+            423.0,
+            792.0,
+            718.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 98.44301105476916
+    },
+    {
+      "image_id": 2279,
+      "file_name": "2279.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            269.0,
+            612.0,
+            317.0,
+            680.0
+          ],
+          [
+            142.0,
+            659.0,
+            186.0,
+            718.0
+          ],
+          [
+            456.0,
+            558.0,
+            489.0,
+            607.0
+          ],
+          [
+            513.0,
+            538.0,
+            543.0,
+            585.0
+          ],
+          [
+            0.0,
+            471.0,
+            1279.0,
+            718.0
+          ],
+          [
+            894.0,
+            520.0,
+            1279.0,
+            646.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "a traffic cone",
+          "a traffic cone",
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 118.71085502207279
+    },
+    {
+      "image_id": 2371,
+      "file_name": "2371.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            299.0,
+            663.0,
+            346.0,
+            718.0
+          ],
+          [
+            0.0,
+            613.0,
+            1279.0,
+            718.0
+          ],
+          [
+            668.0,
+            404.0,
+            756.0,
+            462.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 85.66654101014137
+    },
+    {
+      "image_id": 2402,
+      "file_name": "2402.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            178.0,
+            96.0,
+            643.0,
+            544.0
+          ],
+          [
+            0.0,
+            430.0,
+            1278.0,
+            718.0
+          ],
+          [
+            179.0,
+            98.0,
+            513.0,
+            542.0
+          ],
+          [
+            181.0,
+            99.0,
+            508.0,
+            383.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 100.03214597236365
+    },
+    {
+      "image_id": 2578,
+      "file_name": "2578.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            339.0,
+            16.0,
+            860.0,
+            718.0
+          ],
+          [
+            341.0,
+            17.0,
+            860.0,
+            718.0
+          ],
+          [
+            341.0,
+            17.0,
+            859.0,
+            718.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 85.4718959890306
+    },
+    {
+      "image_id": 2585,
+      "file_name": "2585.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            561.0,
+            271.0,
+            845.0,
+            601.0
+          ],
+          [
+            1128.0,
+            580.0,
+            1216.0,
+            703.0
+          ],
+          [
+            561.0,
+            273.0,
+            844.0,
+            600.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 87.94388896785676
+    },
+    {
+      "image_id": 2657,
+      "file_name": "2657.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            696.0,
+            126.0,
+            1100.0,
+            556.0
+          ],
+          [
+            0.0,
+            435.0,
+            577.0,
+            718.0
+          ],
+          [
+            696.0,
+            127.0,
+            1100.0,
+            556.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 85.34260198939592
+    },
+    {
+      "image_id": 2758,
+      "file_name": "2758.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            713.0,
+            564.0,
+            1016.0,
+            672.0
+          ],
+          [
+            713.0,
+            564.0,
+            1016.0,
+            672.0
+          ],
+          [
+            970.0,
+            485.0,
+            1075.0,
+            614.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 86.19127993006259
+    },
+    {
+      "image_id": 2788,
+      "file_name": "2788.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            251.0,
+            649.0,
+            296.0,
+            718.0
+          ],
+          [
+            648.0,
+            528.0,
+            1278.0,
+            718.0
+          ],
+          [
+            716.0,
+            522.0,
+            836.0,
+            640.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 84.5482029253617
+    },
+    {
+      "image_id": 2818,
+      "file_name": "2818.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            901.0,
+            560.0,
+            1032.0,
+            718.0
+          ],
+          [
+            901.0,
+            561.0,
+            1032.0,
+            718.0
+          ],
+          [
+            903.0,
+            616.0,
+            1031.0,
+            718.0
+          ],
+          [
+            794.0,
+            593.0,
+            873.0,
+            676.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 98.67504297289997
+    },
+    {
+      "image_id": 2911,
+      "file_name": "2911.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            773.0,
+            158.0,
+            1278.0,
+            718.0
+          ],
+          [
+            748.0,
+            484.0,
+            777.0,
+            536.0
+          ],
+          [
+            3.0,
+            470.0,
+            416.0,
+            718.0
+          ],
+          [
+            775.0,
+            159.0,
+            1278.0,
+            718.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 94.56222399603575
+    },
+    {
+      "image_id": 2941,
+      "file_name": "2941.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            638.0,
+            502.0,
+            723.0,
+            567.0
+          ],
+          [
+            638.0,
+            503.0,
+            723.0,
+            567.0
+          ],
+          [
+            0.0,
+            0.0,
+            233.0,
+            472.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 87.10842998698354
+    },
+    {
+      "image_id": 2963,
+      "file_name": "2963.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            225.0,
+            21.0,
+            780.0,
+            718.0
+          ],
+          [
+            225.0,
+            21.0,
+            780.0,
+            718.0
+          ],
+          [
+            225.0,
+            22.0,
+            780.0,
+            718.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 86.08442603144795
+    },
+    {
+      "image_id": 2989,
+      "file_name": "2989.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            709.0,
+            566.0,
+            746.0,
+            600.0
+          ],
+          [
+            0.0,
+            521.0,
+            1279.0,
+            718.0
+          ],
+          [
+            76.0,
+            177.0,
+            261.0,
+            254.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 87.32039004098624
+    },
+    {
+      "image_id": 3033,
+      "file_name": "3033.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            467.0,
+            370.0,
+            772.0,
+            718.0
+          ],
+          [
+            0.0,
+            574.0,
+            1278.0,
+            718.0
+          ],
+          [
+            469.0,
+            371.0,
+            771.0,
+            718.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 87.4379170127213
+    },
+    {
+      "image_id": 3101,
+      "file_name": "3101.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            304.0,
+            544.0,
+            393.0,
+            639.0
+          ],
+          [
+            304.0,
+            545.0,
+            393.0,
+            639.0
+          ],
+          [
+            702.0,
+            410.0,
+            766.0,
+            479.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 86.22037596069276
+    },
+    {
+      "image_id": 3109,
+      "file_name": "3109.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            392.0,
+            392.0,
+            673.0,
+            633.0
+          ],
+          [
+            675.0,
+            467.0,
+            721.0,
+            556.0
+          ],
+          [
+            677.0,
+            467.0,
+            702.0,
+            528.0
+          ],
+          [
+            0.0,
+            451.0,
+            1279.0,
+            718.0
+          ],
+          [
+            478.0,
+            366.0,
+            533.0,
+            404.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "a traffic cone",
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 108.90977003145963
+    },
+    {
+      "image_id": 3113,
+      "file_name": "3113.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            591.0,
+            240.0,
+            905.0,
+            718.0
+          ],
+          [
+            591.0,
+            241.0,
+            905.0,
+            718.0
+          ],
+          [
+            1007.0,
+            598.0,
+            1279.0,
+            695.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 86.0643070191145
+    },
+    {
+      "image_id": 3114,
+      "file_name": "3114.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            646.0,
+            574.0,
+            682.0,
+            633.0
+          ],
+          [
+            0.0,
+            525.0,
+            1279.0,
+            718.0
+          ],
+          [
+            648.0,
+            576.0,
+            730.0,
+            623.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 85.64850699622184
+    },
+    {
+      "image_id": 3242,
+      "file_name": "3242.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            1198.0,
+            565.0,
+            1226.0,
+            610.0
+          ],
+          [
+            0.0,
+            541.0,
+            1279.0,
+            718.0
+          ],
+          [
+            1213.0,
+            514.0,
+            1279.0,
+            608.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 86.12235798500478
+    },
+    {
+      "image_id": 3287,
+      "file_name": "3287.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            4.0,
+            0.0,
+            1278.0,
+            718.0
+          ],
+          [
+            3.0,
+            0.0,
+            1278.0,
+            667.0
+          ],
+          [
+            3.0,
+            0.0,
+            1276.0,
+            669.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 88.82314607035369
+    },
+    {
+      "image_id": 3437,
+      "file_name": "3437.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            0.0,
+            247.0,
+            1278.0,
+            718.0
+          ],
+          [
+            0.0,
+            248.0,
+            1278.0,
+            718.0
+          ],
+          [
+            1020.0,
+            412.0,
+            1278.0,
+            504.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 86.5186839364469
+    },
+    {
+      "image_id": 3457,
+      "file_name": "3457.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            637.0,
+            461.0,
+            881.0,
+            654.0
+          ],
+          [
+            637.0,
+            461.0,
+            881.0,
+            654.0
+          ],
+          [
+            972.0,
+            435.0,
+            1220.0,
+            520.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 86.26860298682004
+    },
+    {
+      "image_id": 3463,
+      "file_name": "3463.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            504.0,
+            281.0,
+            855.0,
+            610.0
+          ],
+          [
+            504.0,
+            281.0,
+            855.0,
+            610.0
+          ],
+          [
+            504.0,
+            282.0,
+            855.0,
+            609.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 99.91852194070816
+    },
+    {
+      "image_id": 3680,
+      "file_name": "3680.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            288.0,
+            297.0,
+            629.0,
+            677.0
+          ],
+          [
+            0.0,
+            569.0,
+            1279.0,
+            718.0
+          ],
+          [
+            0.0,
+            195.0,
+            263.0,
+            669.0
+          ],
+          [
+            0.0,
+            195.0,
+            261.0,
+            556.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 97.53516095224768
+    },
+    {
+      "image_id": 3715,
+      "file_name": "3715.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            463.0,
+            0.0,
+            1279.0,
+            716.0
+          ],
+          [
+            463.0,
+            0.0,
+            1277.0,
+            716.0
+          ],
+          [
+            568.0,
+            0.0,
+            1279.0,
+            430.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 86.87800797633827
+    },
+    {
+      "image_id": 3759,
+      "file_name": "3759.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            97.0,
+            585.0,
+            167.0,
+            687.0
+          ],
+          [
+            229.0,
+            554.0,
+            275.0,
+            629.0
+          ],
+          [
+            286.0,
+            542.0,
+            325.0,
+            603.0
+          ],
+          [
+            0.0,
+            512.0,
+            1278.0,
+            718.0
+          ],
+          [
+            419.0,
+            336.0,
+            703.0,
+            623.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "a traffic cone",
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 111.14059609826654
+    },
+    {
+      "image_id": 3764,
+      "file_name": "3764.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            399.0,
+            389.0,
+            577.0,
+            567.0
+          ],
+          [
+            0.0,
+            510.0,
+            1279.0,
+            718.0
+          ],
+          [
+            399.0,
+            389.0,
+            575.0,
+            567.0
+          ],
+          [
+            397.0,
+            430.0,
+            475.0,
+            531.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 97.16015390586108
+    },
+    {
+      "image_id": 3787,
+      "file_name": "3787.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            593.0,
+            435.0,
+            1109.0,
+            625.0
+          ],
+          [
+            593.0,
+            436.0,
+            1109.0,
+            625.0
+          ],
+          [
+            593.0,
+            436.0,
+            1107.0,
+            625.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 88.19200401194394
+    },
+    {
+      "image_id": 4090,
+      "file_name": "4090.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            789.0,
+            513.0,
+            896.0,
+            629.0
+          ],
+          [
+            705.0,
+            484.0,
+            1279.0,
+            597.0
+          ],
+          [
+            183.0,
+            523.0,
+            241.0,
+            578.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 87.85119594540447
+    },
+    {
+      "image_id": 4140,
+      "file_name": "4140.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            913.0,
+            94.0,
+            1278.0,
+            718.0
+          ],
+          [
+            59.0,
+            477.0,
+            624.0,
+            718.0
+          ],
+          [
+            60.0,
+            477.0,
+            622.0,
+            621.0
+          ],
+          [
+            914.0,
+            95.0,
+            1278.0,
+            718.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 99.9761139973998
+    },
+    {
+      "image_id": 4376,
+      "file_name": "4376.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            343.0,
+            302.0,
+            565.0,
+            616.0
+          ],
+          [
+            0.0,
+            510.0,
+            1278.0,
+            718.0
+          ],
+          [
+            344.0,
+            304.0,
+            563.0,
+            615.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 85.9784510685131
+    },
+    {
+      "image_id": 4393,
+      "file_name": "4393.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            0.0,
+            4.0,
+            1279.0,
+            718.0
+          ],
+          [
+            478.0,
+            3.0,
+            975.0,
+            718.0
+          ],
+          [
+            0.0,
+            546.0,
+            1279.0,
+            718.0
+          ],
+          [
+            478.0,
+            3.0,
+            974.0,
+            718.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 96.22413502074778
+    },
+    {
+      "image_id": 4416,
+      "file_name": "4416.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            290.0,
+            257.0,
+            607.0,
+            718.0
+          ],
+          [
+            290.0,
+            258.0,
+            607.0,
+            718.0
+          ],
+          [
+            291.0,
+            258.0,
+            606.0,
+            718.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 98.01963099744171
+    },
+    {
+      "image_id": 4465,
+      "file_name": "4465.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            734.0,
+            242.0,
+            961.0,
+            575.0
+          ],
+          [
+            734.0,
+            243.0,
+            961.0,
+            575.0
+          ],
+          [
+            735.0,
+            243.0,
+            960.0,
+            574.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 86.15427697077394
+    },
+    {
+      "image_id": 4468,
+      "file_name": "4468.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            714.0,
+            166.0,
+            1151.0,
+            677.0
+          ],
+          [
+            714.0,
+            167.0,
+            1151.0,
+            677.0
+          ],
+          [
+            716.0,
+            167.0,
+            1151.0,
+            677.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 89.34413304086775
+    },
+    {
+      "image_id": 4523,
+      "file_name": "4523.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            708.0,
+            210.0,
+            1197.0,
+            718.0
+          ],
+          [
+            708.0,
+            211.0,
+            1197.0,
+            718.0
+          ],
+          [
+            708.0,
+            211.0,
+            1196.0,
+            718.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 88.79947196692228
+    },
+    {
+      "image_id": 4563,
+      "file_name": "4563.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            770.0,
+            238.0,
+            1198.0,
+            646.0
+          ],
+          [
+            452.0,
+            294.0,
+            680.0,
+            635.0
+          ],
+          [
+            0.0,
+            554.0,
+            340.0,
+            693.0
+          ],
+          [
+            770.0,
+            239.0,
+            1197.0,
+            645.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 98.88235304970294
+    },
+    {
+      "image_id": 4598,
+      "file_name": "4598.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            294.0,
+            261.0,
+            606.0,
+            718.0
+          ],
+          [
+            295.0,
+            261.0,
+            606.0,
+            718.0
+          ],
+          [
+            295.0,
+            261.0,
+            605.0,
+            718.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 88.03588594309986
+    },
+    {
+      "image_id": 4599,
+      "file_name": "4599.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            815.0,
+            405.0,
+            1279.0,
+            669.0
+          ],
+          [
+            815.0,
+            406.0,
+            1279.0,
+            669.0
+          ],
+          [
+            0.0,
+            265.0,
+            341.0,
+            528.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 86.56545903068036
+    },
+    {
+      "image_id": 4647,
+      "file_name": "4647.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            0.0,
+            0.0,
+            1279.0,
+            718.0
+          ],
+          [
+            461.0,
+            467.0,
+            794.0,
+            547.0
+          ]
+        ],
+        "scores": [
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 71.6030130861327
+    },
+    {
+      "image_id": 4730,
+      "file_name": "4730.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            220.0,
+            576.0,
+            285.0,
+            678.0
+          ],
+          [
+            415.0,
+            545.0,
+            457.0,
+            610.0
+          ],
+          [
+            0.0,
+            497.0,
+            1279.0,
+            718.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "a traffic cone",
+          "road debris"
+        ]
+      },
+      "latency_ms": 77.97741109970957
+    },
+    {
+      "image_id": 4789,
+      "file_name": "4789.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            0.0,
+            385.0,
+            1279.0,
+            591.0
+          ],
+          [
+            0.0,
+            386.0,
+            522.0,
+            566.0
+          ],
+          [
+            0.0,
+            387.0,
+            522.0,
+            566.0
+          ],
+          [
+            0.0,
+            386.0,
+            1279.0,
+            565.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 95.94009001739323
+    },
+    {
+      "image_id": 4828,
+      "file_name": "4828.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            486.0,
+            467.0,
+            721.0,
+            632.0
+          ],
+          [
+            0.0,
+            554.0,
+            1279.0,
+            718.0
+          ],
+          [
+            487.0,
+            469.0,
+            720.0,
+            631.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 86.06228698045015
+    },
+    {
+      "image_id": 4838,
+      "file_name": "4838.jpg",
+      "predictions": {
+        "boxes": [
+          [
+            430.0,
+            646.0,
+            479.0,
+            718.0
+          ],
+          [
+            547.0,
+            651.0,
+            594.0,
+            718.0
+          ],
+          [
+            430.0,
+            646.0,
+            480.0,
+            718.0
+          ],
+          [
+            547.0,
+            652.0,
+            594.0,
+            718.0
+          ],
+          [
+            740.0,
+            477.0,
+            897.0,
+            680.0
+          ]
+        ],
+        "scores": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "labels": [
+          "a traffic cone",
+          "a traffic cone",
+          "road debris",
+          "road debris",
+          "a cardboard box"
+        ]
+      },
+      "latency_ms": 110.37789098918438
+    }
+  ]
+}

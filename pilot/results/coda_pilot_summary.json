@@ -1,0 +1,473 @@
+{
+  "evaluated_images": 100,
+  "annotated_novel_objects": 270,
+  "iou_threshold": 0.5,
+  "models": {
+    "florence2_base": {
+      "detected_annotated_novel_objects": 86,
+      "novel_recall": 0.31851851851851853,
+      "timing": {
+        "n": 100,
+        "mean_ms": 179.20020851306617,
+        "median_ms": 151.2397532351315,
+        "p95_ms": 358.88836022932077,
+        "fps_sequential_estimate": 5.5803506496873645
+      },
+      "peak_pytorch_allocated_gb": 0.6127738952636719
+    },
+    "grounding_dino_tiny": {
+      "detected_annotated_novel_objects": 253,
+      "novel_recall": 0.937037037037037,
+      "timing": {
+        "n": 100,
+        "mean_ms": 139.288620329462,
+        "median_ms": 140.11989906430244,
+        "p95_ms": 143.2078829035163,
+        "fps_sequential_estimate": 7.179337390482304
+      },
+      "peak_pytorch_allocated_gb": 1.9451909065246582
+    },
+    "yolo26n": {
+      "detected_annotated_novel_objects": 166,
+      "novel_recall": 0.6148148148148148,
+      "timing": {
+        "n": 100,
+        "mean_ms": 8.975352998822927,
+        "median_ms": 7.921316660940647,
+        "p95_ms": 9.942216239869595,
+        "fps_sequential_estimate": 111.41623066314439
+      },
+      "peak_pytorch_allocated_gb": 0.05861806869506836
+    }
+  },
+  "yolo_missed_annotated_novel_objects": 104,
+  "recovered_by_model": {
+    "florence2_base": {
+      "recovered_count": 17,
+      "recovery_rate": 0.16346153846153846
+    },
+    "grounding_dino_tiny": {
+      "recovered_count": 91,
+      "recovery_rate": 0.875
+    }
+  },
+  "example_recoveries": [
+    {
+      "image_id": 54,
+      "file_name": "0054.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        700,
+        703,
+        705,
+        706,
+        707,
+        708,
+        709,
+        710,
+        711
+      ]
+    },
+    {
+      "image_id": 205,
+      "file_name": "0205.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        2809,
+        2820
+      ]
+    },
+    {
+      "image_id": 218,
+      "file_name": "0218.jpg",
+      "model": "florence2_base",
+      "recovered_gt_ids": [
+        3052
+      ]
+    },
+    {
+      "image_id": 218,
+      "file_name": "0218.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        3047,
+        3048,
+        3049,
+        3052
+      ]
+    },
+    {
+      "image_id": 261,
+      "file_name": "0261.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        3882
+      ]
+    },
+    {
+      "image_id": 263,
+      "file_name": "0263.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        3916,
+        3917,
+        3918,
+        3919
+      ]
+    },
+    {
+      "image_id": 459,
+      "file_name": "0459.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        6507,
+        6508,
+        6509,
+        6510
+      ]
+    },
+    {
+      "image_id": 543,
+      "file_name": "0543.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        7699
+      ]
+    },
+    {
+      "image_id": 570,
+      "file_name": "0570.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        8206
+      ]
+    },
+    {
+      "image_id": 585,
+      "file_name": "0585.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        8538,
+        8539,
+        8540,
+        8541,
+        8544,
+        8545,
+        8546
+      ]
+    },
+    {
+      "image_id": 654,
+      "file_name": "0654.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        9743,
+        9754
+      ]
+    },
+    {
+      "image_id": 713,
+      "file_name": "0713.jpg",
+      "model": "florence2_base",
+      "recovered_gt_ids": [
+        10441,
+        10442,
+        10443
+      ]
+    },
+    {
+      "image_id": 713,
+      "file_name": "0713.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        10441,
+        10442,
+        10443
+      ]
+    },
+    {
+      "image_id": 793,
+      "file_name": "0793.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        11065
+      ]
+    },
+    {
+      "image_id": 1171,
+      "file_name": "1171.jpg",
+      "model": "florence2_base",
+      "recovered_gt_ids": [
+        13673
+      ]
+    },
+    {
+      "image_id": 1171,
+      "file_name": "1171.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        13673
+      ]
+    },
+    {
+      "image_id": 1339,
+      "file_name": "1339.jpg",
+      "model": "florence2_base",
+      "recovered_gt_ids": [
+        14822,
+        14824
+      ]
+    },
+    {
+      "image_id": 1339,
+      "file_name": "1339.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        14821,
+        14822,
+        14824,
+        14825,
+        14826,
+        14831
+      ]
+    },
+    {
+      "image_id": 1742,
+      "file_name": "1742.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        17756
+      ]
+    },
+    {
+      "image_id": 1806,
+      "file_name": "1806.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        18230
+      ]
+    },
+    {
+      "image_id": 1829,
+      "file_name": "1829.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        18416
+      ]
+    },
+    {
+      "image_id": 2006,
+      "file_name": "2006.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        19609,
+        19611,
+        19612,
+        19613
+      ]
+    },
+    {
+      "image_id": 2167,
+      "file_name": "2167.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        20748,
+        20749
+      ]
+    },
+    {
+      "image_id": 2170,
+      "file_name": "2170.jpg",
+      "model": "florence2_base",
+      "recovered_gt_ids": [
+        20759,
+        20760
+      ]
+    },
+    {
+      "image_id": 2170,
+      "file_name": "2170.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        20759,
+        20760
+      ]
+    },
+    {
+      "image_id": 2279,
+      "file_name": "2279.jpg",
+      "model": "florence2_base",
+      "recovered_gt_ids": [
+        21636,
+        21639
+      ]
+    },
+    {
+      "image_id": 2279,
+      "file_name": "2279.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        21636,
+        21639,
+        21644,
+        21645
+      ]
+    },
+    {
+      "image_id": 2818,
+      "file_name": "2818.jpg",
+      "model": "florence2_base",
+      "recovered_gt_ids": [
+        25437
+      ]
+    },
+    {
+      "image_id": 2818,
+      "file_name": "2818.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        25437,
+        25438,
+        25439,
+        25440
+      ]
+    },
+    {
+      "image_id": 2911,
+      "file_name": "2911.jpg",
+      "model": "florence2_base",
+      "recovered_gt_ids": [
+        26215
+      ]
+    },
+    {
+      "image_id": 2911,
+      "file_name": "2911.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        26215,
+        26216,
+        26218,
+        26219,
+        26220
+      ]
+    },
+    {
+      "image_id": 2989,
+      "file_name": "2989.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        26760
+      ]
+    },
+    {
+      "image_id": 3033,
+      "file_name": "3033.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        27120
+      ]
+    },
+    {
+      "image_id": 3242,
+      "file_name": "3242.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        28698,
+        28700,
+        28701
+      ]
+    },
+    {
+      "image_id": 3457,
+      "file_name": "3457.jpg",
+      "model": "florence2_base",
+      "recovered_gt_ids": [
+        30377
+      ]
+    },
+    {
+      "image_id": 3457,
+      "file_name": "3457.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        30377,
+        30378
+      ]
+    },
+    {
+      "image_id": 3759,
+      "file_name": "3759.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        32614,
+        32615,
+        32617,
+        32619,
+        32620
+      ]
+    },
+    {
+      "image_id": 4090,
+      "file_name": "4090.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        34988
+      ]
+    },
+    {
+      "image_id": 4393,
+      "file_name": "4393.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        37119
+      ]
+    },
+    {
+      "image_id": 4647,
+      "file_name": "4647.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        39095
+      ]
+    },
+    {
+      "image_id": 4730,
+      "file_name": "4730.jpg",
+      "model": "florence2_base",
+      "recovered_gt_ids": [
+        39717,
+        39718
+      ]
+    },
+    {
+      "image_id": 4730,
+      "file_name": "4730.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        39717,
+        39718,
+        39722,
+        39723,
+        39724
+      ]
+    },
+    {
+      "image_id": 4789,
+      "file_name": "4789.jpg",
+      "model": "florence2_base",
+      "recovered_gt_ids": [
+        40156
+      ]
+    },
+    {
+      "image_id": 4789,
+      "file_name": "4789.jpg",
+      "model": "grounding_dino_tiny",
+      "recovered_gt_ids": [
+        40156
+      ]
+    }
+  ],
+  "caveat": "Novel annotations are non-exhaustive. Recall is on annotated novel-class instances only; this is not a false-positive or AP evaluation."
+}

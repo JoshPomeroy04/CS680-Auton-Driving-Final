@@ -1,0 +1,537 @@
+{
+  "evaluated_images": 100,
+  "annotated_novel_objects": 270,
+  "iou_threshold": 0.5,
+  "models": {
+    "florence2_base": {
+      "detected_annotated_novel_objects": 86,
+      "novel_recall": 0.31851851851851853,
+      "timing": {
+        "n": 100,
+        "mean_ms": 179.20020851306617,
+        "median_ms": 151.2397532351315,
+        "p95_ms": 358.88836022932077,
+        "fps_sequential_estimate": 5.5803506496873645
+      },
+      "peak_pytorch_allocated_gb": 0.6127738952636719
+    },
+    "florence2_base_ft": {
+      "detected_annotated_novel_objects": 112,
+      "novel_recall": 0.4148148148148148,
+      "timing": {
+        "n": 100,
+        "mean_ms": 219.20337753137574,
+        "median_ms": 205.69965901086107,
+        "p95_ms": 412.4549213331193,
+        "fps_sequential_estimate": 4.561973502697807
+      },
+      "peak_pytorch_allocated_gb": 0.6127738952636719
+    },
+    "florence2_base_ft_open_vocab_all": {
+      "detected_annotated_novel_objects": 162,
+      "novel_recall": 0.6,
+      "timing": {
+        "n": 100,
+        "mean_ms": 866.7924347158987,
+        "median_ms": 855.6879459647462,
+        "p95_ms": 957.9389030870515,
+        "fps_sequential_estimate": 1.1536787354723068
+      },
+      "peak_pytorch_allocated_gb": 0.612769603729248
+    },
+    "florence2_base_ft_open_vocab_rare": {
+      "detected_annotated_novel_objects": 12,
+      "novel_recall": 0.044444444444444446,
+      "timing": {
+        "n": 100,
+        "mean_ms": 62.818954419344664,
+        "median_ms": 63.98979801451787,
+        "p95_ms": 72.79151353286579,
+        "fps_sequential_estimate": 15.918762246893701
+      },
+      "peak_pytorch_allocated_gb": 0.6127710342407227
+    },
+    "florence2_base_ft_phrase_grounding": {
+      "detected_annotated_novel_objects": 88,
+      "novel_recall": 0.32592592592592595,
+      "timing": {
+        "n": 100,
+        "mean_ms": 91.74823109176941,
+        "median_ms": 88.21343199815601,
+        "p95_ms": 110.38666614331305,
+        "fps_sequential_estimate": 10.899392697825085
+      },
+      "peak_pytorch_allocated_gb": 0.6127853393554688
+    },
+    "yolo26n": {
+      "detected_annotated_novel_objects": 166,
+      "novel_recall": 0.6148148148148148,
+      "timing": {
+        "n": 100,
+        "mean_ms": 8.975352998822927,
+        "median_ms": 7.921316660940647,
+        "p95_ms": 9.942216239869595,
+        "fps_sequential_estimate": 111.41623066314439
+      },
+      "peak_pytorch_allocated_gb": 0.05861806869506836
+    }
+  },
+  "yolo_missed_annotated_novel_objects": 104,
+  "recovered_by_model": {
+    "florence2_base": {
+      "recovered_count": 17,
+      "recovery_rate": 0.16346153846153846
+    },
+    "florence2_base_ft": {
+      "recovered_count": 26,
+      "recovery_rate": 0.25
+    },
+    "florence2_base_ft_open_vocab_all": {
+      "recovered_count": 43,
+      "recovery_rate": 0.41346153846153844
+    },
+    "florence2_base_ft_open_vocab_rare": {
+      "recovered_count": 1,
+      "recovery_rate": 0.009615384615384616
+    },
+    "florence2_base_ft_phrase_grounding": {
+      "recovered_count": 20,
+      "recovery_rate": 0.19230769230769232
+    }
+  },
+  "example_recoveries": [
+    {
+      "image_id": 205,
+      "file_name": "0205.jpg",
+      "model": "florence2_base_ft_open_vocab_all",
+      "recovered_gt_ids": [
+        2820
+      ]
+    },
+    {
+      "image_id": 218,
+      "file_name": "0218.jpg",
+      "model": "florence2_base",
+      "recovered_gt_ids": [
+        3052
+      ]
+    },
+    {
+      "image_id": 218,
+      "file_name": "0218.jpg",
+      "model": "florence2_base_ft",
+      "recovered_gt_ids": [
+        3048,
+        3052
+      ]
+    },
+    {
+      "image_id": 218,
+      "file_name": "0218.jpg",
+      "model": "florence2_base_ft_open_vocab_all",
+      "recovered_gt_ids": [
+        3047,
+        3048,
+        3052
+      ]
+    },
+    {
+      "image_id": 218,
+      "file_name": "0218.jpg",
+      "model": "florence2_base_ft_open_vocab_rare",
+      "recovered_gt_ids": [
+        3052
+      ]
+    },
+    {
+      "image_id": 218,
+      "file_name": "0218.jpg",
+      "model": "florence2_base_ft_phrase_grounding",
+      "recovered_gt_ids": [
+        3052
+      ]
+    },
+    {
+      "image_id": 261,
+      "file_name": "0261.jpg",
+      "model": "florence2_base_ft",
+      "recovered_gt_ids": [
+        3882
+      ]
+    },
+    {
+      "image_id": 261,
+      "file_name": "0261.jpg",
+      "model": "florence2_base_ft_open_vocab_all",
+      "recovered_gt_ids": [
+        3882
+      ]
+    },
+    {
+      "image_id": 261,
+      "file_name": "0261.jpg",
+      "model": "florence2_base_ft_phrase_grounding",
+      "recovered_gt_ids": [
+        3882
+      ]
+    },
+    {
+      "image_id": 263,
+      "file_name": "0263.jpg",
+      "model": "florence2_base_ft",
+      "recovered_gt_ids": [
+        3916
+      ]
+    },
+    {
+      "image_id": 263,
+      "file_name": "0263.jpg",
+      "model": "florence2_base_ft_open_vocab_all",
+      "recovered_gt_ids": [
+        3917,
+        3918,
+        3919
+      ]
+    },
+    {
+      "image_id": 263,
+      "file_name": "0263.jpg",
+      "model": "florence2_base_ft_phrase_grounding",
+      "recovered_gt_ids": [
+        3917,
+        3918
+      ]
+    },
+    {
+      "image_id": 459,
+      "file_name": "0459.jpg",
+      "model": "florence2_base_ft_open_vocab_all",
+      "recovered_gt_ids": [
+        6507,
+        6509
+      ]
+    },
+    {
+      "image_id": 459,
+      "file_name": "0459.jpg",
+      "model": "florence2_base_ft_phrase_grounding",
+      "recovered_gt_ids": [
+        6509
+      ]
+    },
+    {
+      "image_id": 543,
+      "file_name": "0543.jpg",
+      "model": "florence2_base_ft_open_vocab_all",
+      "recovered_gt_ids": [
+        7699
+      ]
+    },
+    {
+      "image_id": 543,
+      "file_name": "0543.jpg",
+      "model": "florence2_base_ft_phrase_grounding",
+      "recovered_gt_ids": [
+        7699
+      ]
+    },
+    {
+      "image_id": 570,
+      "file_name": "0570.jpg",
+      "model": "florence2_base_ft",
+      "recovered_gt_ids": [
+        8206
+      ]
+    },
+    {
+      "image_id": 570,
+      "file_name": "0570.jpg",
+      "model": "florence2_base_ft_open_vocab_all",
+      "recovered_gt_ids": [
+        8206
+      ]
+    },
+    {
+      "image_id": 570,
+      "file_name": "0570.jpg",
+      "model": "florence2_base_ft_phrase_grounding",
+      "recovered_gt_ids": [
+        8206
+      ]
+    },
+    {
+      "image_id": 654,
+      "file_name": "0654.jpg",
+      "model": "florence2_base_ft_open_vocab_all",
+      "recovered_gt_ids": [
+        9743
+      ]
+    },
+    {
+      "image_id": 654,
+      "file_name": "0654.jpg",
+      "model": "florence2_base_ft_phrase_grounding",
+      "recovered_gt_ids": [
+        9743
+      ]
+    },
+    {
+      "image_id": 713,
+      "file_name": "0713.jpg",
+      "model": "florence2_base",
+      "recovered_gt_ids": [
+        10441,
+        10442,
+        10443
+      ]
+    },
+    {
+      "image_id": 713,
+      "file_name": "0713.jpg",
+      "model": "florence2_base_ft",
+      "recovered_gt_ids": [
+        10441,
+        10442,
+        10443
+      ]
+    },
+    {
+      "image_id": 713,
+      "file_name": "0713.jpg",
+      "model": "florence2_base_ft_open_vocab_all",
+      "recovered_gt_ids": [
+        10441,
+        10442,
+        10443
+      ]
+    },
+    {
+      "image_id": 713,
+      "file_name": "0713.jpg",
+      "model": "florence2_base_ft_phrase_grounding",
+      "recovered_gt_ids": [
+        10441,
+        10442
+      ]
+    },
+    {
+      "image_id": 793,
+      "file_name": "0793.jpg",
+      "model": "florence2_base_ft_open_vocab_all",
+      "recovered_gt_ids": [
+        11065
+      ]
+    },
+    {
+      "image_id": 1171,
+      "file_name": "1171.jpg",
+      "model": "florence2_base",
+      "recovered_gt_ids": [
+        13673
+      ]
+    },
+    {
+      "image_id": 1339,
+      "file_name": "1339.jpg",
+      "model": "florence2_base",
+      "recovered_gt_ids": [
+        14822,
+        14824
+      ]
+    },
+    {
+      "image_id": 1339,
+      "file_name": "1339.jpg",
+      "model": "florence2_base_ft",
+      "recovered_gt_ids": [
+        14821,
+        14822
+      ]
+    },
+    {
+      "image_id": 1339,
+      "file_name": "1339.jpg",
+      "model": "florence2_base_ft_open_vocab_all",
+      "recovered_gt_ids": [
+        14821,
+        14822,
+        14824,
+        14826
+      ]
+    },
+    {
+      "image_id": 1829,
+      "file_name": "1829.jpg",
+      "model": "florence2_base_ft_open_vocab_all",
+      "recovered_gt_ids": [
+        18416
+      ]
+    },
+    {
+      "image_id": 2006,
+      "file_name": "2006.jpg",
+      "model": "florence2_base_ft_open_vocab_all",
+      "recovered_gt_ids": [
+        19611,
+        19613
+      ]
+    },
+    {
+      "image_id": 2167,
+      "file_name": "2167.jpg",
+      "model": "florence2_base_ft_open_vocab_all",
+      "recovered_gt_ids": [
+        20748
+      ]
+    },
+    {
+      "image_id": 2170,
+      "file_name": "2170.jpg",
+      "model": "florence2_base",
+      "recovered_gt_ids": [
+        20759,
+        20760
+      ]
+    },
+    {
+      "image_id": 2170,
+      "file_name": "2170.jpg",
+      "model": "florence2_base_ft",
+      "recovered_gt_ids": [
+        20759,
+        20760
+      ]
+    },
+    {
+      "image_id": 2170,
+      "file_name": "2170.jpg",
+      "model": "florence2_base_ft_open_vocab_all",
+      "recovered_gt_ids": [
+        20759,
+        20760
+      ]
+    },
+    {
+      "image_id": 2170,
+      "file_name": "2170.jpg",
+      "model": "florence2_base_ft_phrase_grounding",
+      "recovered_gt_ids": [
+        20759,
+        20760
+      ]
+    },
+    {
+      "image_id": 2279,
+      "file_name": "2279.jpg",
+      "model": "florence2_base",
+      "recovered_gt_ids": [
+        21636,
+        21639
+      ]
+    },
+    {
+      "image_id": 2279,
+      "file_name": "2279.jpg",
+      "model": "florence2_base_ft",
+      "recovered_gt_ids": [
+        21636,
+        21639
+      ]
+    },
+    {
+      "image_id": 2279,
+      "file_name": "2279.jpg",
+      "model": "florence2_base_ft_open_vocab_all",
+      "recovered_gt_ids": [
+        21636,
+        21639
+      ]
+    },
+    {
+      "image_id": 2279,
+      "file_name": "2279.jpg",
+      "model": "florence2_base_ft_phrase_grounding",
+      "recovered_gt_ids": [
+        21636
+      ]
+    },
+    {
+      "image_id": 2818,
+      "file_name": "2818.jpg",
+      "model": "florence2_base",
+      "recovered_gt_ids": [
+        25437
+      ]
+    },
+    {
+      "image_id": 2818,
+      "file_name": "2818.jpg",
+      "model": "florence2_base_ft",
+      "recovered_gt_ids": [
+        25437,
+        25438
+      ]
+    },
+    {
+      "image_id": 2818,
+      "file_name": "2818.jpg",
+      "model": "florence2_base_ft_phrase_grounding",
+      "recovered_gt_ids": [
+        25437,
+        25438
+      ]
+    },
+    {
+      "image_id": 2911,
+      "file_name": "2911.jpg",
+      "model": "florence2_base",
+      "recovered_gt_ids": [
+        26215
+      ]
+    },
+    {
+      "image_id": 2911,
+      "file_name": "2911.jpg",
+      "model": "florence2_base_ft",
+      "recovered_gt_ids": [
+        26215,
+        26216
+      ]
+    },
+    {
+      "image_id": 2911,
+      "file_name": "2911.jpg",
+      "model": "florence2_base_ft_open_vocab_all",
+      "recovered_gt_ids": [
+        26215,
+        26216,
+        26218
+      ]
+    },
+    {
+      "image_id": 2989,
+      "file_name": "2989.jpg",
+      "model": "florence2_base_ft",
+      "recovered_gt_ids": [
+        26760
+      ]
+    },
+    {
+      "image_id": 2989,
+      "file_name": "2989.jpg",
+      "model": "florence2_base_ft_open_vocab_all",
+      "recovered_gt_ids": [
+        26760
+      ]
+    },
+    {
+      "image_id": 3242,
+      "file_name": "3242.jpg",
+      "model": "florence2_base_ft_open_vocab_all",
+      "recovered_gt_ids": [
+        28702
+      ]
+    }
+  ],
+  "caveat": "Novel annotations are non-exhaustive. Recall is on annotated novel-class instances only; this is not a false-positive or AP evaluation."
+}
