@@ -7,6 +7,9 @@ a complementary evaluation of common driving classes under different weather and
 lighting conditions. The repository contains the inference runners, evaluation
 scripts, and CODA visualization tools used for the final experiments.
 
+
+The result files for the test evaluation and pilot images can be found [here](https://drive.google.com/drive/folders/1AqEA4YWpVukpBoW1UFYgt0hHwzx1GwY5?usp=sharing)
+
 ## Final results
 
 The saved CODA test evaluation covers **4,884 images** and **13,518 annotated
