@@ -1,0 +1,9 @@
+numpy>=1.26
+Pillow>=10.0
+ultralytics>=8.4
+transformers>=4.56
+accelerate>=1.0
+safetensors>=0.4
+# Install a CUDA-enabled PyTorch build separately from https://pytorch.org/get-started/locally/
+# Optional for official COCO/BDD mAP:
+# pycocotools>=2.0.8
