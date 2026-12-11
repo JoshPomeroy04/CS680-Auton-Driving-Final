@@ -1,0 +1,17 @@
+person
+car
+truck
+bus
+bicycle
+motorcycle
+animal
+dog
+cat
+traffic cone
+traffic barrier
+road debris
+cardboard box
+tire
+fallen object
+construction equipment
+road obstacle
