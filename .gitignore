@@ -2,7 +2,9 @@ __pycache__/
 *.py[cod]
 /.venv/
 /data/
-/pilot/
 *.pt
-/results/*
-!/results/*_summary.json
+/results
+/pilot/results/filtered_recoveries
+/pilot/results/recoveries_val
+/pilot/results/visualizations_florence_val
+/pilot/results/visualizations_val
